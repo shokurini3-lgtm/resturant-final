@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>navigation</title>
+    </head>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: aqua;
+        }
+        .topnav{
+            overflow: hidden;
+            background-color: #333;
+        }
+        .topnav a{
+            float: left;
+            color: deeppink;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a:hover{
+            background-color: blueviolet;
+            color: deepskyblue;
+        }
+        .topnav a.active{
+            background-color: yellowgreen;
+            color: darkcyan;
+        }
+        .carousel-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px; 
+        }
+        .myslides {
+            display: none;
+            max-height: 100%;
+            max-width: 100%;
+        }
+    </style>
+    </head>
+    <body>
+        <div class="topnav">
+             <a class="" href="index.html">HOME</a>
+            <a class="" href="menu.html">MENU</a>
+            <a class="" href="rating.html">RATINGS</a>
+            <a class="active" href="gallery.html">GALLERY</a>
+            <a class="" href="contactme.html">CONTACT ME</a>
+
+        </div>
+        <h1>my favourite places</h1>
+        <div class="carousel-container">
+            <img src="kfc1.webp" alt="slide 1" height="300" width="300" class="myslides">
+            <img src="kfc2.webp" alt="slide 2" height="300" width="300" class="myslides">
+            <img src="kfc3.webp" alt="slide 3" height="300" width="300" class="myslides">
+        </div>
+        <script src="script.js">
+            
+        </script>
+    </body>
+</html>
